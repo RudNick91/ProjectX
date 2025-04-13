@@ -1,1 +1,1 @@
-linia 50 KK-PON R3 big3
+linia 100 KK-PON R3 big3
