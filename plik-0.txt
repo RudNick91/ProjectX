@@ -1,1 +1,1 @@
-linia 450 KK-PON R3 big3
+linia 500 KK-PON R3 big3
